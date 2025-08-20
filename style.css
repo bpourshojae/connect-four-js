@@ -1,0 +1,12 @@
+td{
+            
+            display:inline-block;
+            background-color: rgb(126, 123, 123);
+            border-radius: 50%;
+            border:4px solid  black;
+            width: 100px;
+            height: 100px;
+            padding:10px;
+            margin:3px;
+            
+        }
